@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="kuznia"
+version="0.1.0"
+displayName="Кузня кирок"

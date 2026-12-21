@@ -1,0 +1,20 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "kuznia:item/red_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "kuznia:level": 0.5
+      },
+      "model": "kuznia:item/red_pickaxe_5"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0
+      },
+      "model": "kuznia:item/red_pickaxe_10"
+    }
+  ]
+}
