@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "ingredient": {
-    "item": "kuznia:raw_red"
-  },
-  "result": "kuznia:red_ingot",
-  "experience": 0.7,
-  "cookingtime": 200
-}

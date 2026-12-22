@@ -1,7 +1,0 @@
-{
-  "parent": "item/handheld",
-  "textures": {
-    "layer0": "kuznia:item/red_pickaxe",
-    "layer1": "kuznia:item/deco_10"
-  }
-}
