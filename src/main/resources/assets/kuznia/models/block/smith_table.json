@@ -1,8 +1,0 @@
-{
-  "parent": "block/cube_bottom_top",
-  "textures": {
-    "top": "kuznia:block/smith_top",
-    "side": "kuznia:block/smith_side",
-    "bottom": "kuznia:block/smith_side"
-  }
-}
