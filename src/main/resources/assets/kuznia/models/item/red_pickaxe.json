@@ -1,0 +1,215 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "kuznia:item/red_pickaxe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_0_1"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_0_2"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_0_3"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_0_4"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_0_5"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_0_6"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_0_7"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 0,
+        "kuznia:luck": 0,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_5_0"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_5_1"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_5_2"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_5_3"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 0,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_5_4"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_5_5"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_5_6"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 0.5,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_5_7"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 0,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_10_0"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_10_1"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_10_2"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 0
+      },
+      "model": "kuznia:item/red_pickaxe_10_3"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_10_4"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 0,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_10_5"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 0,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_10_6"
+    },
+    {
+      "predicate": {
+        "kuznia:level": 1.0,
+        "kuznia:speed": 1,
+        "kuznia:luck": 1,
+        "kuznia:durability": 1
+      },
+      "model": "kuznia:item/red_pickaxe_10_7"
+    }
+  ]
+}

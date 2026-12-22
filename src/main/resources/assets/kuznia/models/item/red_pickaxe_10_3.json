@@ -1,0 +1,9 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "kuznia:item/red_pickaxe",
+    "layer1": "kuznia:item/deco_10",
+    "layer2": "kuznia:item/up_speed",
+    "layer3": "kuznia:item/up_luck"
+  }
+}
