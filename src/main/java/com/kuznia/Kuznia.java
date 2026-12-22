@@ -40,7 +40,7 @@ public class Kuznia {
             () -> new BlockItem(SMITH_TABLE.get(), new Item.Properties()));
     public static final RegistryObject<net.minecraft.world.inventory.MenuType<SmithMenu>> SMITH_MENU =
             MENUS.register("smith_table", () -> new net.minecraft.world.inventory.MenuType<>(
-                    SmithMenu::new, net.minecraft.world.flag.FeatureFlags.VANILLA_FLAGS));
+                     SmithMenu::new, net.minecraft.world.flag.FeatureFlags.DEFAULT_FLAGS));
 
     public Kuznia() {
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
